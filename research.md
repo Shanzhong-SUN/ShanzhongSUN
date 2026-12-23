@@ -67,6 +67,8 @@ Communications in Number Theory and Physics, Volume 20 (2026) Number 2, pp. 229-
 
 * Sun Shanzhong, Xie Zhifu, You Peng, _Degeneracy of Planar 4-body Kite Central Configurations: Restricted and Full Space Perspective_, [arXiv: 2610.04593](https://arxiv.org/pdf/2610.04593)
 
+* Di Yue, Sun Shanzhong, _On the GPPV Invariants for Seifert Manifolds Associated with the Arnold 14 Unimodal Singularities_, [arXiv: 2612.25672](https://arxiv.org/pdf/2612.25672)
+
 
 
 
