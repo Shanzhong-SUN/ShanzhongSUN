@@ -1,6 +1,7 @@
 ### Past courses
 
 #### Undergraduate Courses
+* 2026.09-2026.12 **数学分析3**
 * 2026.03-2026.06 **数学分析2**
 * 2025.09-2025.12 **数学分析1**
 * 2025.03-2025.06 **数学分析4**
@@ -28,6 +29,9 @@
 * 2004.09-2005.01 **解析几何**
 
 #### Graduate Courses/Seminars
+* 2026.09-2026.12 **Granduate course: Symplectic Geometry, Symplectic Category**
+* 2026.09-2026.12 **Reading seminar: Gutzwiller’s classic “Chaos in classical and quantum mechanics”**
+* 2026.09-2026.12 **Working seminar: wild character variety, spectral network, Fukaya category, microlocal sheaf, and resurgence**
 * 2026.03-2026.06 **Granduate course: Classical Mechanics and Celestial Mechanics**
 * 2026.03-2026.06 **Reading seminar: Gutzwiller’s classic “Chaos in classical and quantum mechanics”**
 * 2026.03-2026.06 **Working seminar: wild character variety, spectral network, Fukaya category, microlocal sheaf, and resurgence**
