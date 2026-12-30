@@ -38,15 +38,15 @@ More precisely, I am interested in
 
 ### [Teaching](https://shanzhong-sun.github.io/ShanzhongSUN/teaching)
 
-Autumn 2026
+Spring 2027
 
-* Calculus III (Multivariables)
+* Calculus IV (Multivariables, differential forms, Fourier Analysis, Kepler Problem)
 
-* Granduate course: Symplectic Geometry and Symplectic Topology
+* Granduate course: Morse Theory and Tolpology
 
 * Reading seminar: Gutzwiller's classic "Chaos in classical and quantum mechanics"
 
-* Working seminar: wild character variety, spectral network, Fukaya category, microlocal sheaf, HyperKahler, resurgence and mould
+* Working seminar: wild character variety, spectral network, Fukaya category, microlocal sheaf, HyperKahler, resurgence and mould, WKB, Derived geometry (DAG, DSG, DPG)
   
 ---------
 ### [News](https://shanzhong-sun.github.io/ShanzhongSUN/event)
