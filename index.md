@@ -57,14 +57,13 @@ Autumn 2026
     
 * 讨论班报告
 
-    > 题目：Exact Resurgence in Exact WKB Analysis
+    > 题目：The Quantum B-Model
     > 
-    > 摘要：Building upon formal, non-rigorous resurgence formulae for the late coefficients in WKB expansions of one-dimensional Schrödinger equations, Dingle formulated explicit remainder representations known as exact resurgence formulae. These formulae provide global representations of Borel-resummed WKB expansions and naturally encode the Stokes phenomenon. His pioneering ideas were later extended by Berry and Howls into the theory of hyperasymptotics. More recently, such formulae have re-emerged in mathematical physics through the work of Gaiotto and Hao, who formulated Thermodynamic Bethe Ansatz (TBA) and open TBA equations for Voros coefficients and WKB expansions.
-The aim of this talk is to place several of these developments on a rigorous mathematical foundation. We will present explicit examples of WKB expansions for which the derivation of exact resurgence formulae is fully accessible, complete with asymptotic expansions for the late coefficients and rigorous error bounds. Additionally, a general theorem concerning a broad class of Voros coefficients will be discussed, together with an explicit illustration involving a cubic potential.
+    > 摘要：We construct a canonical quantization of B-twisted closed string field theory (BCOV theory) on Calabi–Yau manifolds of arbitrary dimension. This provides a mathematical construction of B-model invariants at all genera for compact Calabi–Yau manifolds. Mirror symmetry predicts that these invariants coincide with the Gromov–Witten invariants of their mirrors. This is joint work with Minghao Wang.
     > 
-    > 报告人：Gergo Nemes（哈尔滨工业大学）
+    > 报告人：李思（清华大学）
     > 
-    > 时地：2026年11月09日（周一）上午10:30-11:30，首都师范大学本部新教二楼510教室
+    > 时地：2026年12月30日（周一）上午10:00-11:30，首都师范大学本部新教二楼727教室
     
    
 
